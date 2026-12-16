@@ -1,0 +1,125 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--hero-bg);
+  border-bottom: 1px solid var(--hero-border);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  max-width: var(--container-width);
+  height: var(--header-height);
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+}
+
+.nav {
+  display: flex;
+  align-self: stretch;
+  gap: var(--space-6);
+}
+
+.link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--text-base);
+  font-weight: 500;
+  color: var(--hero-muted);
+  transition: color 120ms ease;
+}
+
+.link:hover {
+  color: var(--hero-text);
+}
+
+.active,
+.active:hover {
+  color: var(--hero-text);
+}
+
+.active::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  background: var(--hero-accent);
+  box-shadow: 0 0 12px var(--hero-glow-color);
+}
+
+.count {
+  min-width: 18px;
+  padding: 0 5px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 18px;
+  text-align: center;
+  color: var(--hero-on-accent);
+  background: var(--hero-accent);
+  border-radius: 9px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-left: auto;
+}
+
+.iconButton {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  color: var(--hero-muted);
+  border-radius: var(--radius-pill);
+}
+
+.iconButton:hover {
+  color: var(--hero-text);
+  background: var(--hero-tint);
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 2px var(--space-3) 2px 2px;
+  color: var(--hero-text);
+  border: 1px solid var(--hero-border);
+  border-radius: var(--radius-pill);
+}
+
+.profile:hover {
+  border-color: var(--hero-border-strong);
+}
+
+.userName {
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+@media (max-width: 720px) {
+  .inner {
+    padding: 0 var(--space-4);
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .profile {
+    padding: 0;
+    border: 0;
+  }
+
+  .userName {
+    display: none;
+  }
+}

@@ -1,0 +1,18 @@
+.text {
+  max-width: 900px;
+  margin: 0 auto;
+  font-size: clamp(1.75rem, 4.2vw, 3.25rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+  text-align: center;
+  color: var(--hero-text);
+}
+
+.line {
+  display: block;
+}
+
+.line span {
+  transition: opacity 180ms linear;
+}

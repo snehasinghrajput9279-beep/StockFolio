@@ -1,0 +1,49 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.mark {
+  width: 28px;
+  height: 28px;
+}
+
+.mark rect {
+  fill: var(--color-primary);
+}
+
+.mark path {
+  fill: none;
+  stroke: var(--color-on-primary);
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.wordmark {
+  font-size: var(--text-md);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+}
+
+.wordmark span {
+  color: var(--color-primary);
+}
+
+.onDark .mark rect {
+  fill: var(--hero-accent);
+}
+
+.onDark .mark path {
+  stroke: var(--hero-on-accent);
+}
+
+.onDark .wordmark {
+  color: var(--hero-text);
+}
+
+.onDark .wordmark span {
+  color: var(--hero-accent);
+}

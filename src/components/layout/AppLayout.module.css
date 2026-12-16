@@ -1,0 +1,32 @@
+.shell {
+  display: flex;
+  overflow-x: clip;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--space-6) var(--space-12);
+}
+
+.footer {
+  padding: var(--space-5) var(--space-6);
+  font-size: var(--text-xs);
+  text-align: center;
+  color: var(--color-text-muted);
+  border-top: 1px solid var(--color-border);
+}
+
+@media (max-width: 720px) {
+  .main {
+    padding: 0 var(--space-4) var(--space-8);
+  }
+
+  .footer {
+    padding-bottom: calc(var(--bottom-nav-height) + var(--space-5));
+  }
+}

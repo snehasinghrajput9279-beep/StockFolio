@@ -1,0 +1,7 @@
+.avatar {
+  flex-shrink: 0;
+  display: block;
+  object-fit: cover;
+  background: var(--color-primary-soft);
+  border-radius: 50%;
+}
