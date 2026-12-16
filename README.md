@@ -87,3 +87,5 @@ All routes except `/` and `/login` require sign-in.
 ## Deployment
 
 The app is a static single-page application. `vercel.json` rewrites every path to `index.html` so deep links work on Vercel; other hosts need an equivalent SPA fallback.
+# Stockfolio
+Build Your Own investment Basket, explore stocks and discover smarter ways to manage your portfolio - all in one place.
